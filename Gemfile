@@ -12,7 +12,7 @@ end
 
 group :test do
   gem 'rspec'
-  gem 'simplecov', '~> 1.3.0'
+  gem 'simplecov', '~> 1.4.0'
   gem 'webmock'
 end
 
